@@ -1,5 +1,9 @@
-Nama : Ahmad Keenan Aryasatya Gamal
+Nama : Pak Bepe
 
-NPM : 2406398186
+NPM : 2401234567
 
-Kelas : PBP F
+Kelas : PBP A
+
+Hobi : Tidur
+
+Jurusan : Ilmu Sistem Informasi Komputer
